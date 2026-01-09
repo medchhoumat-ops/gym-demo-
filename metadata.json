@@ -1,0 +1,7 @@
+{
+  "name": "M Fitness Gym - Membership App",
+  "description": "A premium fitness registration and program discovery app with custom branding and AI-powered training recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
